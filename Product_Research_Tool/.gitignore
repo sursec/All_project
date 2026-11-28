@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+products.db
+products_export.csv
